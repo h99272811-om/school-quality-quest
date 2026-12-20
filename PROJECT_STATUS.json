@@ -41,7 +41,7 @@
     "24": 42,
     "25": 43,
     "26": 26,
-    "27": 56,
+    "27": 70,
     "15": 8,
     "17": 8,
     "10": 10,
@@ -68,7 +68,7 @@
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1032,
+  "totalQuestionRecords": 1046,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -106,10 +106,10 @@
     },
     "27": {
       "edition": "2024",
-      "printedPages": "15، 20–21، 26–28، 32–33، 36–38، 40–41، 43، 46–47، 90، 98، 102، 106، 110–111، 113، 48–70، 80، 82، 94",
+      "printedPages": "15، 20–21، 26–28، 32–33، 36–38، 40–41، 43، 46–47، 90، 98، 102، 106، 110–111، 113، 48–70، 80، 82، 94، 73–76، 78، 83–86",
       "method": "مراجعة بصرية لصفحات مختارة",
       "remaining": "استكمال مؤشرات المجالات الخمسة وجداول الأحكام وبقية الإجراءات",
-      "addedThisBatch": 21
+      "addedThisBatch": 34
     },
     "15": {
       "pdfPages": "1",
@@ -242,6 +242,6 @@
     "source": "23.pdf",
     "action": "استكمال الفصل الثالث في المرجع 23، ثم مراجعة الفجوات في 25 و27 وبقية المراجع الجزئية"
   },
-  "deployment": "pending verification",
+  "deployment": "HTTP 200 and matching counts verified on published Pages for PROJECT_STATUS.json and banks 25,27 after commit fda4d4b70c848c94eebf83a545dee68f7693b7a8; workflow status not verified",
   "next": "استكمال الفصل الثالث في المرجع 23، ثم مراجعة الفجوات في 25 و27 وبقية المراجع الجزئية"
 }
