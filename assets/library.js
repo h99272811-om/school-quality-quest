@@ -9,7 +9,7 @@ function registerApp(){
  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
  let promptEvent=null,btn=$('install'),help=$('installhelp');
  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e});
- const installed=()=>{if(btn){btn.disabled=true;let label=btn.querySelector('span');if(label)label.textContent='التطبيق مثبت'}if(help)help.textContent=''};
+ const installed=()=>{if(btn){btn.disabled=true;let label=btn.querySelector('span');if(label)label.textContent='تثبيت التطبيق'}if(help)help.textContent=''};
  if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone)installed();
  window.addEventListener('appinstalled',installed);
  if(btn)btn.onclick=async()=>{
