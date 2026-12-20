@@ -1,6 +1,69 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SCHOOL QUALITY QUEST</title><link rel="stylesheet" href="assets/app.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
-<header><div class="wrap"><div class="top"><span class="brand">SCHOOL QUALITY QUEST · V4.0 PRO MAX</span><nav class="nav"><a href="library.html">جميع المراجع</a><a href="selection-exams.html">نماذج الترشح</a></nav></div><h1>المكتبة المهنية الذكية</h1><p>التقويم التفاعلي للقيادات والكوادر التربوية</p><small>إعداد: أ. حمد الرواحي</small></div></header>
-<main class="wrap"><div class="hero"><section class="card feature"><h2>نماذج امتحانات الترشح</h2><p>تدريب لوظيفة مساعد مدير المدرسة · ٤٠ سؤالًا من مجالات المكتبة.</p><a class="btn" href="selection-exams.html">فتح النماذج</a></section><section class="card"><h3>الوصول السريع</h3><div class="actions"><a class="btn alt" href="library.html">بحث المراجع</a><button class="alt" id="install">تثبيت التطبيق</button></div><p id="installhelp" role="status"></p></section></div>
-<section class="section"><h2>المجالات المهنية</h2><p class="muted">اختر مجالًا لفتح صفحته واستعراض مراجعه.</p><div class="grid" id="tiles"></div></section>
-<section class="section"><h2>اختبارات المنصة الأصلية</h2><div class="actions"><a class="btn alt" href="evaluation.html">تقويم الأداء المدرسي</a><a class="btn alt" href="planning.html">التخطيط المدرسي</a></div></section></main><footer>المراجع الأصلية محفوظة · تدريب مهني تفاعلي</footer>
-<script src="assets/library.js"></script><script>loadLibrary().then(({rows,groups,paths})=>{groups.forEach((g,i)=>{let a=link('', 'domain.html?category='+i,'card tile'),s=make('span',undefined,'icon');s.append(icon(paths[i]));a.append(s,make('strong',g),make('small',rows.filter(r=>r.cat===i).length+' مرجع'));$('tiles').append(a)})}).catch(e=>$('tiles').textContent=e.message)</script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#164b42">
+<title>SCHOOL QUALITY QUEST | المكتبة المهنية الذكية</title>
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body class="home">
+<header class="mast">
+  <div class="mast-inner">
+    <div class="identity">
+      <span class="wordmark"><i aria-hidden="true"></i> SCHOOL QUALITY QUEST · V4.0</span>
+      <h1>المكتبة المهنية الذكية</h1>
+      <p class="tagline">التقويم التفاعلي للقيادات والكوادر التربوية</p>
+      <div class="credit">إعداد: أ. حمد الرواحي</div>
+    </div>
+    <img class="hero-art" src="assets/hero-illustration.svg" alt="" aria-hidden="true">
+  </div>
+</header>
+<main class="home-main">
+  <section aria-labelledby="start-title">
+    <div class="section-head"><h2 id="start-title">ابدأ من هنا</h2></div>
+    <div class="entry-grid">
+      <a class="entry" href="library.html">
+        <span class="entry-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 6c-2-2-6-2-9-1v13c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1v13"/>
+            <path d="M6 8c1.6-.3 3.2 0 4 1M14 9c1-.9 2.5-1.3 4-1M6 12c1.6-.3 3.2 0 4 1M14 13c1-.9 2.5-1.3 4-1"/>
+          </svg>
+        </span>
+        <div><h3>جميع المراجع</h3><p>تصفح المكتبة والملخصات والاختبارات المرجعية</p></div>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></span>
+      </a>
+      <a class="entry exam" href="selection-exams.html">
+        <span class="entry-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 4H5v17h14V4h-3M9 3h6v4H9zM8 12l1.5 1.5L12 11M14 13h3M8 17h9"/>
+          </svg>
+        </span>
+        <div><h3>نماذج امتحانات الترشح</h3><p>تدريب مساعد مدير المدرسة · ٤٠ سؤالًا للنموذج</p></div>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></span>
+      </a>
+    </div>
+  </section>
+  <section class="domains" aria-labelledby="domain-title">
+    <div class="section-head"><h2 id="domain-title">المجالات المهنية</h2></div>
+    <p class="subhead">اختر المجال للوصول إلى مراجعه واختباراته.</p>
+    <div class="domain-grid" id="tiles" aria-live="polite"></div>
+  </section>
+  <section class="tools" aria-labelledby="tools-title">
+    <h2 id="tools-title">أدوات إضافية</h2>
+    <div class="actions">
+      <a class="btn alt" href="evaluation.html">تقويم الأداء المدرسي</a>
+      <a class="btn alt" href="planning.html">التخطيط المدرسي</a>
+      <button class="alt" id="install">تثبيت التطبيق</button>
+    </div>
+    <p id="installhelp" role="status"></p>
+  </section>
+</main>
+<footer>المراجع الأصلية محفوظة · تدريب مهني تفاعلي</footer>
+<script src="assets/library.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>
