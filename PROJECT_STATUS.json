@@ -50,7 +50,7 @@
     "9": 33,
     "6": 50,
     "18": 72,
-    "20": 23,
+    "20": 26,
     "7": 16,
     "5": 62,
     "12": 61,
@@ -68,7 +68,7 @@
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1811,
+  "totalQuestionRecords": 1814,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -256,11 +256,15 @@
       "coverageMatrix": "banks/coverage-18.json"
     },
     "20": {
-      "pages": "2–8",
-      "method": "مراجعة بصرية",
-      "remaining": "الخريطة تلخص دليلًا آخر؛ يلزم نص الدليل الأصلي للتحقق من اكتمال تفاصيله",
-      "pdfPages": "2–9",
-      "addedThisBatch": 15
+      "source": "20.pdf",
+      "additionalSource": "https://home.moe.gov.om/images/library/file/Book874678.pdf",
+      "addedThisBatch": 3,
+      "reviewedPages": [
+        12,
+        13,
+        14
+      ],
+      "remaining": "مراجعة بقية محاور الدليل ومقارنة التغطية مع المرجع 23."
     },
     "7": {
       "slides": "3–14",
@@ -380,10 +384,10 @@
     "اختبارات الأجهزة الفعلية والتحقق من النشر"
   ],
   "resume": {
-    "reference": 25,
-    "source": "https://portal.moe.gov.om/portal/SiteBuilder/Sites/EPS/arabic/IPS/other/adelh/files/edara-2.pdf",
-    "action": "مراجعة بقية ملاحق الجزء الثاني وربطها بالمحاور"
+    "reference": 20,
+    "source": "https://home.moe.gov.om/images/library/file/Book874678.pdf",
+    "action": "مراجعة بقية محاور الدليل مع تجنب تكرار أسئلة المرجع 23"
   },
   "deployment": "لم يتحقق نشر هذه الدفعة بعد.",
-  "next": "مراجعة بقية ملاحق الجزء الثاني وربطها بالمحاور"
+  "next": "مراجعة بقية محاور الدليل مع تجنب تكرار أسئلة المرجع 23"
 }
