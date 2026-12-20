@@ -26,4 +26,4 @@ async function test(n,mode){
  assert.ok(ids.quiz.elements.every(e=>e.disabled));
  console.log(n,mode,expected+'/'+bank.questions.length);
 }
-(async()=>{for(const n of [22,23])for(const mode of ['full','zero','partial','empty'])await test(n,mode)})().catch(e=>{console.error(e);process.exit(1)});
+(async()=>{for(const n of JSON.parse(fs.readFileSync('banks/catalog.json')).banks)for(const mode of ['full','zero','partial','empty'])await test(n,mode)})().catch(e=>{console.error(e);process.exit(1)});

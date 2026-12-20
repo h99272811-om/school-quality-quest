@@ -25,7 +25,7 @@ for n in catalog:
         assert q['answer'] in q['options'] and q['explanation'].strip() and q['level'], q['id']
         assert isinstance(q['page'],int) and q['page']>0, q['id']
         if 'pdfPage' in q and b.get('pageConvention')=='printed':
-            assert q['pdfPage']==(q['page']//2 if n==23 else q['page']+1), q['id']
+            assert q['pdfPage']==(q['page']//2 if n==23 else q['page']+b.get('pdfOffset',1)), q['id']
 legacy={}
 for name in ('evaluation','planning'):
     s=(root/f'{name}.html').read_text()

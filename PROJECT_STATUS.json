@@ -4,7 +4,8 @@
   "baseCommit": "2195dbf32db6cd4fa4b96a0b1a8ad9e7ce83c213",
   "referencesTotal": 27,
   "complete": [
-    22
+    22,
+    24
   ],
   "partial": [
     23
@@ -31,20 +32,20 @@
     19,
     20,
     21,
-    24,
     25,
     26,
     27
   ],
   "referenceQuestionCounts": {
     "22": 118,
-    "23": 61
+    "23": 61,
+    "24": 42
   },
   "legacyQuestionCounts": {
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 579,
+  "totalQuestionRecords": 621,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -61,6 +62,13 @@
       "added": 61,
       "method": "مراجعة بصرية للنسخة المصورة، صفحتان مطبوعتان لكل صفحة PDF",
       "remaining": "استكمال التغطية التفصيلية لحالات الفصل الثالث"
+    },
+    "24": {
+      "edition": "أكتوبر 2018م",
+      "printedPages": "14–27",
+      "pdfPages": "16–29",
+      "added": 42,
+      "method": "مراجعة بصرية للتعريف والأهداف والشروط والإشراف والفرز والتقييم والتكريم؛ الأحكام خاصة بإصدار 2018"
     }
   },
   "technicalChecks": [
@@ -77,5 +85,6 @@
     "source": "23.pdf",
     "action": "مراجعة فجوات الفصل الثالث ثم المرجع 24"
   },
-  "deployment": "pending verification"
+  "deployment": "pending verification",
+  "next": "استكمال فجوات الفصل الثالث للمرجع 23 ثم المرجع 25"
 }
