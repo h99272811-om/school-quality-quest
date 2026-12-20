@@ -6,7 +6,9 @@
   "complete": [
     22
   ],
-  "partial": [],
+  "partial": [
+    23
+  ],
   "notStarted": [
     1,
     2,
@@ -29,20 +31,20 @@
     19,
     20,
     21,
-    23,
     24,
     25,
     26,
     27
   ],
   "referenceQuestionCounts": {
-    "22": 118
+    "22": 118,
+    "23": 61
   },
   "legacyQuestionCounts": {
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 518,
+  "totalQuestionRecords": 579,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -52,20 +54,28 @@
       "method": "مراجعة بصرية للمصدر وإضافة أسئلة للاختصاصات غير المغطاة",
       "added": 43,
       "correctedCitation": "R22-74: printed 22, PDF 23"
+    },
+    "23": {
+      "printedPages": "8–52",
+      "pdfPages": "4–26",
+      "added": 61,
+      "method": "مراجعة بصرية للنسخة المصورة، صفحتان مطبوعتان لكل صفحة PDF",
+      "remaining": "استكمال التغطية التفصيلية لحالات الفصل الثالث"
     }
   },
   "technicalChecks": [
     "bank schema and unique IDs/options",
-    "legacy record counts"
+    "legacy record counts",
+    "JavaScript syntax"
   ],
   "remaining": [
-    "المراجع 1–21 و23–27 لم تنتج لها بنوك مرجعية موحدة بعد",
-    "اختبارات الأجهزة الفعلية والنشر بعد الحفظ"
+    "استكمال تغطية المرجع 23 والمراجع 1–21 و24–27",
+    "اختبارات الأجهزة الفعلية والتحقق من النشر"
   ],
   "resume": {
     "reference": 23,
     "source": "23.pdf",
-    "action": "قراءة المصدر وفحص صفحاته ثم بناء بنك موثق"
+    "action": "مراجعة فجوات الفصل الثالث ثم المرجع 24"
   },
   "deployment": "pending verification"
 }
