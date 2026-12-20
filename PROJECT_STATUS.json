@@ -62,13 +62,13 @@
     "13": 23,
     "16": 10,
     "19": 36,
-    "21": 33
+    "21": 52
   },
   "legacyQuestionCounts": {
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1155,
+  "totalQuestionRecords": 1174,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -226,10 +226,10 @@
     },
     "21": {
       "edition": "دليل تدريبي",
-      "pdfPages": "4، 8، 12، 15، 18، 35، 37، 40، 42، 45، 48، 53، 61، 70، 74",
+      "pdfPages": "4، 8، 12، 15، 18، 35، 37، 40، 42–46، 48، 52–57، 61، 63–64، 66، 68–71، 73–74",
       "method": "فحص بصري للصفحات المستخدمة",
-      "remaining": "استكمال مراجعة نماذج التصميم والجداول وإجراءات إدخال النتائج قبل الاعتماد",
-      "addedThisBatch": 24
+      "remaining": "مراجعة صور البوابة وبقية الملاحق قبل الاعتماد",
+      "addedThisBatch": 43
     }
   },
   "technicalChecks": [
@@ -244,8 +244,8 @@
   "resume": {
     "reference": 21,
     "source": "21.pdf",
-    "action": "مراجعة نماذج التصميم والجداول وإجراءات إدخال النتائج"
+    "action": "مراجعة صور البوابة والملاحق ثم تقرير اكتمال التغطية"
   },
   "deployment": "HTTP 200 and matching counts verified on published Pages for PROJECT_STATUS.json and banks 25,27 after commit fda4d4b70c848c94eebf83a545dee68f7693b7a8; workflow status not verified",
-  "next": "مراجعة نماذج التصميم والجداول وإجراءات إدخال النتائج"
+  "next": "مراجعة صور البوابة والملاحق ثم تقرير اكتمال التغطية"
 }
