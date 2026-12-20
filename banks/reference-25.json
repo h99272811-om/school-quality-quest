@@ -1860,6 +1860,25 @@
       ],
       "explanation": "يتضمن الجدول الجهة المنفذة والمبررات والأهداف والعائد التربوي.",
       "source": "https://portal.moe.gov.om/portal/SiteBuilder/Sites/EPS/arabic/IPS/other/adelh/files/edara-2.pdf"
+    },
+    {
+      "id": "R25-104",
+      "reference": 25,
+      "page": 210,
+      "axis": "تحليل التحصيل",
+      "level": "تطبيق",
+      "question": "عرض التقرير أسباب التأخر الدراسي ومشروعًا لعلاجه. أي توثيق يجمع بين متابعة التحصيل وتقويم المشروع؟",
+      "answer": "بيان أدوار المشاركين في التحسين ومبررات المشروع وأهدافه وعائده",
+      "options": [
+        "ذكر اسم المشروع وعدد الاجتماعات فقط",
+        "بيان أدوار المشاركين في التحسين ومبررات المشروع وأهدافه وعائده",
+        "إرفاق جدول الحصص وحده",
+        "تسجيل أسباب التأخر دون الإجراءات أو النتائج"
+      ],
+      "explanation": "يطلب التقرير بيان جهود الأطراف في التحصيل ومبررات المشروعات وأهدافها وعائدها.",
+      "source": "https://portal.moe.gov.om/portal/SiteBuilder/Sites/EPS/arabic/IPS/other/adelh/files/edara-2.pdf",
+      "pdfPage": 100,
+      "relatedPages": "210، 214"
     }
   ],
   "additionalSources": [
