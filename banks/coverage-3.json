@@ -1,0 +1,296 @@
+{
+  "reference": 3,
+  "source": "03.pdf",
+  "edition": "الطبعة الرابعة 2024–2025م",
+  "scope": "مكونات المبادرة السبعة ومستويات التنفيذ والتدريب والتوأمة والتقييم والمرفقات",
+  "method": "مراجعة صفحات المكونات والتدريب والتقييم والمرفقات وربط الأسئلة بالمحاور. أرقام page لملف PDF وprintedPage للصفحة المطبوعة.",
+  "groups": [
+    {
+      "axis": "المقدمة",
+      "pdfPages": [
+        5
+      ],
+      "questionIds": [
+        "R3-1"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "تعزيز الصحة",
+      "pdfPages": [
+        15
+      ],
+      "questionIds": [
+        "R3-2",
+        "R3-3"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التخطيط",
+      "pdfPages": [
+        59
+      ],
+      "questionIds": [
+        "R3-4",
+        "R3-5"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التدريب",
+      "pdfPages": [
+        60,
+        61,
+        64,
+        65,
+        70
+      ],
+      "questionIds": [
+        "R3-6",
+        "R3-7",
+        "R3-8",
+        "R3-29",
+        "R3-30",
+        "R3-31",
+        "R3-32"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الأهداف",
+      "pdfPages": [
+        80,
+        81
+      ],
+      "questionIds": [
+        "R3-9",
+        "R3-36",
+        "R3-37"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التوأمة",
+      "pdfPages": [
+        89,
+        90,
+        91
+      ],
+      "questionIds": [
+        "R3-10",
+        "R3-40",
+        "R3-41",
+        "R3-42",
+        "R3-43"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الرؤية والرسالة",
+      "pdfPages": [
+        21
+      ],
+      "questionIds": [
+        "R3-11"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "استراتيجيات التفعيل",
+      "pdfPages": [
+        22
+      ],
+      "questionIds": [
+        "R3-12"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "مستويات التنفيذ",
+      "pdfPages": [
+        25,
+        26,
+        27
+      ],
+      "questionIds": [
+        "R3-13",
+        "R3-14",
+        "R3-15"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "سياسات العمل",
+      "pdfPages": [
+        31,
+        34
+      ],
+      "questionIds": [
+        "R3-16",
+        "R3-17"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "المعارف والمهارات والسلوكيات",
+      "pdfPages": [
+        35,
+        37
+      ],
+      "questionIds": [
+        "R3-18",
+        "R3-19"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الرعاية الصحية",
+      "pdfPages": [
+        38,
+        42
+      ],
+      "questionIds": [
+        "R3-20",
+        "R3-21"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "البيئة المدرسية",
+      "pdfPages": [
+        43,
+        44
+      ],
+      "questionIds": [
+        "R3-22",
+        "R3-23"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الصحة النفسية",
+      "pdfPages": [
+        47,
+        48
+      ],
+      "questionIds": [
+        "R3-24",
+        "R3-25"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التغذية وسلامة الغذاء",
+      "pdfPages": [
+        51
+      ],
+      "questionIds": [
+        "R3-26"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "النشاط البدني",
+      "pdfPages": [
+        54,
+        56
+      ],
+      "questionIds": [
+        "R3-27",
+        "R3-28"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "تحديد الأولويات",
+      "pdfPages": [
+        77
+      ],
+      "questionIds": [
+        "R3-33"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "تحليل الأسباب",
+      "pdfPages": [
+        78,
+        79
+      ],
+      "questionIds": [
+        "R3-34",
+        "R3-35"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "خطة العمل",
+      "pdfPages": [
+        83
+      ],
+      "questionIds": [
+        "R3-38"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "خطة التواصل",
+      "pdfPages": [
+        84
+      ],
+      "questionIds": [
+        "R3-39"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التقييم",
+      "pdfPages": [
+        95,
+        96,
+        97
+      ],
+      "questionIds": [
+        "R3-44",
+        "R3-45",
+        "R3-46"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "شواهد التقييم",
+      "pdfPages": [
+        103
+      ],
+      "questionIds": [
+        "R3-47"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "نماذج التنفيذ",
+      "pdfPages": [
+        105
+      ],
+      "questionIds": [
+        "R3-48"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "نماذج التقويم",
+      "pdfPages": [
+        108,
+        109,
+        117
+      ],
+      "questionIds": [
+        "R3-49",
+        "R3-50",
+        "R3-51"
+      ],
+      "assessment": "covered"
+    }
+  ]
+}
