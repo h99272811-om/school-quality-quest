@@ -12,9 +12,16 @@
 </head>
 <body class="home">
 <header class="mast">
+  <div class="mast-tools">
+    <button class="install-btn" id="install" type="button">
+      <img src="assets/install-icon.png" alt="" width="40" height="40">
+      <span>تثبيت التطبيق</span>
+    </button>
+    <span class="wordmark"><i aria-hidden="true"></i> SCHOOL QUALITY QUEST · V4.0</span>
+  </div>
+  <div class="install-message" id="installhelp" role="status" aria-live="polite"></div>
   <div class="mast-inner">
     <div class="identity">
-      <span class="wordmark"><i aria-hidden="true"></i> SCHOOL QUALITY QUEST · V4.0</span>
       <h1>المكتبة المهنية الذكية</h1>
       <p class="tagline">التقويم التفاعلي للقيادات والكوادر التربوية</p>
       <div class="credit">إعداد: أ. حمد الرواحي</div>
@@ -52,14 +59,26 @@
     <p class="subhead">اختر المجال للوصول إلى مراجعه واختباراته.</p>
     <div class="domain-grid" id="tiles" aria-live="polite"></div>
   </section>
-  <section class="tools" aria-labelledby="tools-title">
-    <h2 id="tools-title">أدوات إضافية</h2>
-    <div class="actions">
-      <a class="btn alt" href="evaluation.html">تقويم الأداء المدرسي</a>
-      <a class="btn alt" href="planning.html">التخطيط المدرسي</a>
-      <button class="alt" id="install">تثبيت التطبيق</button>
+  <section class="test-section" aria-labelledby="tests-title">
+    <div class="section-head"><h2 id="tests-title">الاختبارات التفاعلية</h2></div>
+    <div class="test-grid">
+      <a class="domain-tile test-tile" href="evaluation.html" style="--tint:#e3edf8;--tone:#365f8b">
+        <span class="domain-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18M5 18v-5h3v5M10.5 18V9h3v9M16 18V5h3v13M4 8l4-3 4 1 5-4"/>
+          </svg>
+        </span>
+        <strong>تقويم الأداء المدرسي</strong><small>اختبار تفاعلي</small><span class="mini-arrow" aria-hidden="true">‹</span>
+      </a>
+      <a class="domain-tile test-tile" href="planning.html" style="--tint:#f4ead5;--tone:#876128">
+        <span class="domain-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 14l2 2 5-5M8 19h8"/>
+          </svg>
+        </span>
+        <strong>التخطيط المدرسي</strong><small>اختبار تفاعلي</small><span class="mini-arrow" aria-hidden="true">‹</span>
+      </a>
     </div>
-    <p id="installhelp" role="status"></p>
   </section>
 </main>
 <footer>المراجع الأصلية محفوظة · تدريب مهني تفاعلي</footer>

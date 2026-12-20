@@ -44,3 +44,24 @@ body.home{background:#f3f6f2;color:#183b38}
 @media(max-width:650px){.home .mast-inner{grid-template-columns:1fr 106px;gap:4px;padding:17px 14px 16px}.home .wordmark{font-size:8px;letter-spacing:.06em;padding:4px 7px;gap:5px}.home h1{font-size:clamp(23px,6vw,32px);margin:9px 0 3px}.home .tagline{font-size:14px;margin:0 0 5px}.home .credit{font-size:12px}.home .hero-art{width:110%;max-height:135px}.home .home-main{padding:17px 12px 25px}.home .entry-grid{grid-template-columns:1fr;gap:10px}.home .entry{min-height:98px;border-radius:16px;grid-template-columns:49px 1fr 29px;padding:12px;gap:10px}.home .entry-icon{width:49px;height:49px;border-radius:14px}.home .entry h3{font-size:18px}.home .entry p{font-size:13px}.home .section-head{margin-bottom:9px}.home .section-head h2{font-size:21px}.home .domains{margin-top:20px}.home .domain-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.home .domain-tile{min-height:118px;padding:11px;gap:6px;border-radius:14px}.home .domain-tile strong{font-size:15px}.home .domain-icon{width:39px;height:39px;border-radius:12px}.home .domain-icon svg{width:24px;height:24px}.home .subhead{font-size:13px}.home .mini-arrow{top:10px!important}}
 @media(max-width:360px){.home .mast-inner{grid-template-columns:1fr 78px}.home .wordmark{font-size:7px}.home .entry{grid-template-columns:42px 1fr 26px}.home .entry-icon{width:42px;height:42px}}
 @media(prefers-reduced-motion:reduce){.home .entry,.home .domain-tile{transition:none}}
+/* Installation stays visible at the start of the homepage. */
+.home .mast-tools{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1140px;margin:auto;padding:12px 24px 0}
+.home .install-btn{display:inline-flex;align-items:center;gap:8px;min-height:47px;padding:3px 12px 3px 9px;border:1px solid #e4c47d;border-radius:13px;background:#fff5df;color:#513d16;font-weight:700;box-shadow:0 3px 10px #09282440}
+.home .install-btn img{display:block;width:37px;height:37px;object-fit:contain}
+.home .install-btn:hover{background:#ffebbd}
+.home .install-message:not(:empty){position:relative;z-index:1;max-width:1092px;margin:9px auto 0;padding:10px 15px;border:1px solid #d5b677;border-radius:10px;background:#fff5df;color:#513d16;font-size:14px}
+.home .mast-inner{padding-top:10px}
+.home .test-section{margin-top:27px}
+.home .test-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.home .test-tile{min-height:135px;border-top:3px solid var(--tone)}
+@media(max-width:650px){
+ .home .mast-tools{padding:9px 13px 0;gap:5px}
+ .home .mast-tools .wordmark{font-size:8px;letter-spacing:.035em;white-space:nowrap}
+ .home .install-btn{font-size:14px;min-height:43px;padding:3px 7px;gap:4px}
+ .home .install-btn img{width:32px;height:32px}
+ .home .mast-inner{padding-top:8px}
+ .home .install-message:not(:empty){margin:7px 13px 0}
+ .home .test-section{margin-top:20px}
+ .home .test-grid{gap:9px}
+ .home .test-tile{min-height:112px}
+}
