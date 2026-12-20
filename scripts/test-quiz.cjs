@@ -5,6 +5,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 class Element {
  constructor(tag='div'){this.tag=tag;this.children=[];this.style={};this.checked=false;this.value='';this.name='';this.textContent=''}
  append(...a){this.children.push(...a)}
+ after(...a){this.siblings=(this.siblings||[]).concat(a)}
  get elements(){return this.walk().filter(e=>e.tag==='input')}
  walk(){return this.children.flatMap(e=>[e,...e.walk()])}
  querySelectorAll(s){return this.walk().filter(e=>e.tag==='input'&&(!s.includes(':checked')||e.checked))}
