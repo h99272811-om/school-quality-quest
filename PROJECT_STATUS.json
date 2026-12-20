@@ -1,0 +1,71 @@
+{
+  "version": "4.0 PRO MAX",
+  "updated": "2026-12-20",
+  "baseCommit": "2195dbf32db6cd4fa4b96a0b1a8ad9e7ce83c213",
+  "referencesTotal": 27,
+  "complete": [
+    22
+  ],
+  "partial": [],
+  "notStarted": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "referenceQuestionCounts": {
+    "22": 118
+  },
+  "legacyQuestionCounts": {
+    "evaluation": 300,
+    "planning": 100
+  },
+  "totalQuestionRecords": 518,
+  "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
+  "academicReview": {
+    "22": {
+      "printedPages": "5–25",
+      "pdfPages": "6–26",
+      "axes": 11,
+      "method": "مراجعة بصرية للمصدر وإضافة أسئلة للاختصاصات غير المغطاة",
+      "added": 43,
+      "correctedCitation": "R22-74: printed 22, PDF 23"
+    }
+  },
+  "technicalChecks": [
+    "bank schema and unique IDs/options",
+    "legacy record counts"
+  ],
+  "remaining": [
+    "المراجع 1–21 و23–27 لم تنتج لها بنوك مرجعية موحدة بعد",
+    "اختبارات الأجهزة الفعلية والنشر بعد الحفظ"
+  ],
+  "resume": {
+    "reference": 23,
+    "source": "23.pdf",
+    "action": "قراءة المصدر وفحص صفحاته ثم بناء بنك موثق"
+  },
+  "deployment": "pending verification"
+}
