@@ -1,0 +1,144 @@
+{
+  "reference": 6,
+  "source": "06.pdf",
+  "edition": "دليل مذاكرة تدريبي غير رسمي",
+  "scope": "دليل المذاكرة التدريبي غير الرسمي فقط",
+  "method": "فحص بصري لصفحات دليل المذاكرة وربط الأسئلة بأمثلتها. يلزم الدليل الرسمي للقبول الأكاديمي للمرجع.",
+  "groups": [
+    {
+      "axis": "التشخيص",
+      "pages": [
+        2,
+        3
+      ],
+      "questionIds": [
+        "R6-1",
+        "R6-2",
+        "R6-17"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "الإنجاز الدراسي",
+      "pages": [
+        3
+      ],
+      "questionIds": [
+        "R6-3",
+        "R6-4",
+        "R6-18",
+        "R6-19"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "النمو الشخصي",
+      "pages": [
+        4
+      ],
+      "questionIds": [
+        "R6-5",
+        "R6-20",
+        "R6-21"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "التدريس والتقويم",
+      "pages": [
+        5
+      ],
+      "questionIds": [
+        "R6-6",
+        "R6-22",
+        "R6-23",
+        "R6-24"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "مناخ المدرسة",
+      "pages": [
+        6
+      ],
+      "questionIds": [
+        "R6-7",
+        "R6-25",
+        "R6-26"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "القيادة والإدارة والحوكمة",
+      "pages": [
+        7
+      ],
+      "questionIds": [
+        "R6-8",
+        "R6-27",
+        "R6-28"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "فريق التقويم الذاتي والشواهد",
+      "pages": [
+        8,
+        9
+      ],
+      "questionIds": [
+        "R6-9",
+        "R6-10",
+        "R6-29",
+        "R6-30",
+        "R6-31",
+        "R6-32"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "بناء الخطة ومؤشرات النجاح",
+      "pages": [
+        10,
+        11
+      ],
+      "questionIds": [
+        "R6-11",
+        "R6-12",
+        "R6-33",
+        "R6-34",
+        "R6-35",
+        "R6-36"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "المثال والمبادرات",
+      "pages": [
+        12,
+        13
+      ],
+      "questionIds": [
+        "R6-13",
+        "R6-14",
+        "R6-37",
+        "R6-38"
+      ],
+      "assessment": "study-guide-covered"
+    },
+    {
+      "axis": "التنفيذ والتقويم والتطبيق",
+      "pages": [
+        14,
+        15
+      ],
+      "questionIds": [
+        "R6-15",
+        "R6-16",
+        "R6-39",
+        "R6-40"
+      ],
+      "assessment": "study-guide-covered"
+    }
+  ]
+}
