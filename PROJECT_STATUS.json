@@ -48,7 +48,7 @@
     "4": 13,
     "8": 32,
     "9": 33,
-    "6": 40,
+    "6": 50,
     "18": 72,
     "20": 23,
     "7": 16,
@@ -68,7 +68,7 @@
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1755,
+  "totalQuestionRecords": 1765,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -262,12 +262,11 @@
       "coverageMatrix": "banks/coverage-9.json"
     },
     "6": {
-      "edition": "دليل مذاكرة تدريبي غير رسمي",
-      "pdfPages": "1–17",
-      "method": "فحص دليل المذاكرة بصريًا وربط محاوره بالأسئلة",
-      "remaining": "المصدر المرفق دليل مذاكرة غير رسمي. يلزم التحقق من الدليل الرسمي للخطة المدرسية قبل اعتماد المرجع.",
-      "addedThisBatch": 24,
-      "coverageMatrix": "banks/coverage-6.json"
+      "source": "06.pdf",
+      "supplementalSource": "https://home.moe.gov.om/file/ggg/dlelamladartmadrsia.pdf",
+      "addedThisBatch": 10,
+      "coverageMatrix": "banks/coverage-6.json",
+      "remaining": "التحقق من وثيقة ارتقاء الأصلية ومطابقة محاورها"
     },
     "18": {
       "edition": "سبتمبر 2020",
@@ -405,10 +404,10 @@
     "اختبارات الأجهزة الفعلية والتحقق من النشر"
   ],
   "resume": {
-    "reference": 25,
-    "source": "25.pdf",
-    "action": "استكمال مراجعة المحاور والملاحق المتاحة وتوثيق الإصدار"
+    "reference": 13,
+    "source": "13.pdf",
+    "action": "استكمال محاور الدليل التجريبي وتوثيق الإصدار"
   },
   "deployment": "لم يتحقق نشر هذه الدفعة بعد.",
-  "next": "استكمال مراجعة المحاور والملاحق المتاحة وتوثيق الإصدار"
+  "next": "استكمال محاور الدليل التجريبي وتوثيق الإصدار"
 }
