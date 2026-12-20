@@ -223,5 +223,19 @@
       "pdfPage": 2
     }
   ],
-  "reviewNote": "تغطية للملخص المصور فقط؛ لم يتحقق من التشريع الساري."
+  "reviewNote": "تغطية للملخص المصور فقط؛ لم يتحقق من التشريع الساري.",
+  "additionalSources": [
+    {
+      "title": "قانون الخدمة المدنية، المرسوم السلطاني 120/2004",
+      "url": "https://mjla.gov.om/laws/ar/1/show/74"
+    },
+    {
+      "title": "اللائحة التنفيذية لقانون الخدمة المدنية",
+      "url": "https://mjla.gov.om/decisions/ar/114/show/1042/"
+    },
+    {
+      "title": "القرار 718/2024 بتعديل بعض أحكام اللائحة",
+      "url": "https://mjla.gov.om/decisions/ar/1095/show/1977/index.php"
+    }
+  ]
 }
