@@ -1,0 +1,193 @@
+{
+  "reference": 1,
+  "source": "https://www.oman2040.om/2026-05-ar-doc.pdf",
+  "legacySource": "01.pdf",
+  "edition": "الوثيقة المعتمدة؛ الأسئلة السابقة من مسودة سبتمبر 2019",
+  "scope": "منظومة التخطيط والشركاء والأولويات الوطنية الاثنتا عشرة",
+  "method": "مراجعة صفحات الوثيقة المعتمدة وربط الأسئلة بأولوياتها. أرقام الأسئلة الجديدة تشير إلى صفحات ملف الوثيقة المعتمدة.",
+  "legacyQuestionIds": [
+    "R1-1",
+    "R1-2",
+    "R1-3",
+    "R1-4",
+    "R1-5",
+    "R1-6",
+    "R1-7",
+    "R1-8",
+    "R1-9",
+    "R1-10",
+    "R1-11",
+    "R1-12",
+    "R1-13",
+    "R1-14",
+    "R1-15",
+    "R1-16",
+    "R1-17"
+  ],
+  "groups": [
+    {
+      "axis": "التعليم والبحث",
+      "pdfPages": [
+        20
+      ],
+      "questionIds": [
+        "R1-18",
+        "R1-19"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الصحة",
+      "pdfPages": [
+        22
+      ],
+      "questionIds": [
+        "R1-20",
+        "R1-21"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "المواطنة والهوية",
+      "pdfPages": [
+        24
+      ],
+      "questionIds": [
+        "R1-22",
+        "R1-23"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "الرفاه والحماية",
+      "pdfPages": [
+        26
+      ],
+      "questionIds": [
+        "R1-24",
+        "R1-25"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "القيادة الاقتصادية",
+      "pdfPages": [
+        28
+      ],
+      "questionIds": [
+        "R1-26",
+        "R1-27"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التنويع والاستدامة المالية",
+      "pdfPages": [
+        30
+      ],
+      "questionIds": [
+        "R1-28",
+        "R1-29"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "سوق العمل",
+      "pdfPages": [
+        32
+      ],
+      "questionIds": [
+        "R1-30",
+        "R1-31"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "القطاع الخاص والاستثمار",
+      "pdfPages": [
+        34
+      ],
+      "questionIds": [
+        "R1-32",
+        "R1-33"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "المحافظات والمدن",
+      "pdfPages": [
+        36
+      ],
+      "questionIds": [
+        "R1-34",
+        "R1-35"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "البيئة والموارد",
+      "pdfPages": [
+        38
+      ],
+      "questionIds": [
+        "R1-36",
+        "R1-37"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "التشريع والقضاء والرقابة",
+      "pdfPages": [
+        40
+      ],
+      "questionIds": [
+        "R1-38",
+        "R1-39"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "حوكمة الجهاز الإداري",
+      "pdfPages": [
+        42
+      ],
+      "questionIds": [
+        "R1-40",
+        "R1-41"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "إعداد الرؤية",
+      "pdfPages": [
+        9
+      ],
+      "questionIds": [
+        "R1-42"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "منظومة التخطيط",
+      "pdfPages": [
+        14
+      ],
+      "questionIds": [
+        "R1-43"
+      ],
+      "assessment": "covered"
+    },
+    {
+      "axis": "شركاء الرؤية",
+      "pdfPages": [
+        15,
+        16
+      ],
+      "questionIds": [
+        "R1-44",
+        "R1-45"
+      ],
+      "assessment": "covered"
+    }
+  ]
+}
