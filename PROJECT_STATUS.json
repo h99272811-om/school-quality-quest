@@ -39,7 +39,7 @@
     "22": 118,
     "23": 76,
     "24": 42,
-    "25": 95,
+    "25": 103,
     "26": 26,
     "27": 113,
     "15": 8,
@@ -68,7 +68,7 @@
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1803,
+  "totalQuestionRecords": 1811,
   "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
   "academicReview": {
     "22": {
@@ -102,7 +102,7 @@
       "source": "25.pdf",
       "additionalSource": "https://portal.moe.gov.om/portal/SiteBuilder/Sites/EPS/arabic/IPS/other/adelh/files/edara-2.pdf",
       "edition": "نسخة تتضمن الإشارة إلى القرار الوزاري 21/1993 ودليل التعليم الأساسي 2003",
-      "addedThisBatch": 17,
+      "addedThisBatch": 25,
       "reviewedPages": [
         169,
         170,
@@ -113,7 +113,13 @@
         206,
         208,
         209,
-        210
+        210,
+        174,
+        175,
+        211,
+        212,
+        213,
+        214
       ],
       "remaining": "مراجعة بقية الملاحق والتحقق من سريان التنظيمات الواردة في الإصدار القديم."
     },
