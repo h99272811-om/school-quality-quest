@@ -1,7 +1,7 @@
 {
   "version": "4.0 PRO MAX",
-  "updated": "2026-12-20",
-  "baseCommit": "2195dbf32db6cd4fa4b96a0b1a8ad9e7ce83c213",
+  "updated": "2026-12-21",
+  "baseCommit": "951d9e2f72bf5d4b7bbc86e77be7299c44eeb9a7",
   "referencesTotal": 28,
   "complete": [
     1,
@@ -9,9 +9,11 @@
     3,
     4,
     5,
+    6,
     7,
     8,
     9,
+    11,
     12,
     14,
     15,
@@ -19,21 +21,19 @@
     17,
     18,
     19,
+    20,
     21,
     22,
+    23,
     24,
     26,
-    27
+    27,
+    28
   ],
   "partial": [
-    6,
     10,
-    11,
     13,
-    20,
-    23,
-    25,
-    28
+    25
   ],
   "notStarted": [],
   "referenceQuestionCounts": {
@@ -42,36 +42,36 @@
     "3": 51,
     "4": 13,
     "5": 62,
-    "6": 51,
+    "6": 57,
     "7": 16,
     "8": 32,
     "9": 33,
-    "10": 12,
-    "11": 24,
+    "10": 19,
+    "11": 30,
     "12": 61,
-    "13": 33,
+    "13": 42,
     "14": 110,
     "15": 8,
     "16": 97,
     "17": 8,
     "18": 72,
     "19": 57,
-    "20": 27,
+    "20": 31,
     "21": 73,
     "22": 118,
-    "23": 77,
+    "23": 85,
     "24": 42,
-    "25": 104,
+    "25": 114,
     "26": 26,
     "27": 113,
-    "28": 13
+    "28": 21
   },
   "legacyQuestionCounts": {
     "evaluation": 300,
     "planning": 100
   },
-  "totalQuestionRecords": 1837,
-  "countNote": "مجموع السجلات الفعلية. فحص التكرار النصي داخل البنوك المرجعية، ولم تراجع المطابقة الدلالية مع الاختبارات القديمة.",
+  "totalQuestionRecords": 1895,
+  "countNote": "عدد السجلات الفعلية مع الاختبارات القديمة. توجد حالات تشابه محفوظة موثقة في مراجعة التكرار.",
   "academicReview": {
     "22": {
       "printedPages": "5–25",
@@ -82,16 +82,12 @@
       "correctedCitation": "R22-74: printed 22, PDF 23"
     },
     "23": {
+      "status": "complete",
       "source": "23.pdf",
       "edition": "إبريل 2016م، الطبعة الأولى",
-      "addedThisBatch": 7,
-      "reviewedPages": [
-        40,
-        41,
-        45,
-        50
-      ],
-      "remaining": "مراجعة تفصيلية لبقية الحالات والتحقق من التحديثات التنظيمية اللاحقة لإصدار 2016."
+      "addedThisBatch": 8,
+      "coverageMatrix": "banks/coverage-23.json",
+      "reviewNote": "اكتملت المحاور الأساسية والحالات والتوصيات في إصدار ٢٠١٦ ضمن نطاق النسخة المتاحة. صدرت قرارات وتوجيهات لاحقة تستلزم مراجعة الجهة المختصة."
     },
     "24": {
       "edition": "أكتوبر 2018م",
@@ -101,29 +97,12 @@
       "method": "مراجعة بصرية للتعريف والأهداف والشروط والإشراف والفرز والتقييم والتكريم؛ الأحكام خاصة بإصدار 2018"
     },
     "25": {
+      "status": "partial",
       "source": "25.pdf",
-      "additionalSource": "https://portal.moe.gov.om/portal/SiteBuilder/Sites/EPS/arabic/IPS/other/adelh/files/edara-2.pdf",
       "edition": "نسخة تتضمن الإشارة إلى القرار الوزاري 21/1993 ودليل التعليم الأساسي 2003",
-      "addedThisBatch": 25,
-      "reviewedPages": [
-        169,
-        170,
-        171,
-        172,
-        203,
-        204,
-        206,
-        208,
-        209,
-        210,
-        174,
-        175,
-        211,
-        212,
-        213,
-        214
-      ],
-      "remaining": "مراجعة بقية الملاحق والتحقق من سريان التنظيمات الواردة في الإصدار القديم."
+      "addedThisBatch": 10,
+      "coverageMatrix": "banks/coverage-25.json",
+      "reviewNote": "أضيفت أسئلة من المتن حول السجلات والموارد البشرية والجداول والصيانة والامتحانات. تبقى مطابقة جميع الملاحق والتوجيهات السارية."
     },
     "26": {
       "slides": "2–26",
@@ -217,9 +196,12 @@
       "remaining": "لا يوجد ضمن الملخص المصور"
     },
     "10": {
-      "pdfPages": "1–2",
-      "method": "مراجعة بصرية للملخص المصور",
-      "remaining": "التحقق من التشريع الساري"
+      "status": "partial",
+      "source": "10.pdf",
+      "edition": "نسخة الملخص المصور؛ غير مؤرخة",
+      "addedThisBatch": 7,
+      "coverageMatrix": "banks/coverage-10.json",
+      "reviewNote": "تمت مراجعة الملخص المصور ذي الصفحتين. لا يعتمد تصنيف الإجازات أو مددها للتطبيق قبل مراجعة قانون الحماية الاجتماعية واللوائح السارية."
     },
     "4": {
       "pdfPages": "2–5",
@@ -243,11 +225,12 @@
       "coverageMatrix": "banks/coverage-9.json"
     },
     "6": {
+      "status": "complete",
       "source": "06.pdf",
-      "supplementalSource": "https://home.moe.gov.om/file/ggg/dlelamladartmadrsia.pdf",
-      "addedThisBatch": 10,
+      "edition": "دليل مذاكرة تدريبي غير رسمي",
+      "addedThisBatch": 6,
       "coverageMatrix": "banks/coverage-6.json",
-      "remaining": "التحقق من وثيقة ارتقاء الأصلية ومطابقة محاورها"
+      "reviewNote": "اكتملت محاور دليل المذاكرة التدريبي المتاح في ١٧ صفحة. لم تتوفر وثيقة ارتقاء مستقلة مطابقة لهذا العنوان."
     },
     "18": {
       "edition": "سبتمبر 2020",
@@ -258,15 +241,12 @@
       "coverageMatrix": "banks/coverage-18.json"
     },
     "20": {
+      "status": "complete",
       "source": "20.pdf",
-      "additionalSource": "https://home.moe.gov.om/images/library/file/Book874678.pdf",
-      "addedThisBatch": 3,
-      "reviewedPages": [
-        12,
-        13,
-        14
-      ],
-      "remaining": "مراجعة بقية محاور الدليل ومقارنة التغطية مع المرجع 23."
+      "edition": "خريطة ذهنية غير مؤرخة",
+      "addedThisBatch": 4,
+      "coverageMatrix": "banks/coverage-20.json",
+      "reviewNote": "اكتملت محاور الخريطة الذهنية ذات ٩ صفحات. تفاصيل إدارة الأزمات في المرجع ٢٣. تراجع الخطط وفق التوجيهات السارية."
     },
     "7": {
       "slides": "3–14",
@@ -325,31 +305,20 @@
       "coverageMatrix": "banks/coverage-3.json"
     },
     "11": {
+      "status": "complete",
       "source": "11.pdf",
       "edition": "النسخة الموجودة في المكتبة؛ يلزم التحقق من التشريعات السارية",
       "addedThisBatch": 6,
-      "reviewedPages": [
-        15,
-        16,
-        24,
-        30
-      ],
-      "remaining": "تحتاج النسخة إلى التحقق من الإصدار والتوجيهات السارية."
+      "coverageMatrix": "banks/coverage-11.json",
+      "reviewNote": "اكتملت المحاور الأساسية والنماذج في النسخة المصورة ذات ٣٢ صفحة. يرجع إلى هيئة الدفاع المدني والإسعاف لتحديث المتطلبات."
     },
     "13": {
+      "status": "partial",
       "source": "13.pdf",
       "edition": "نسخة تجريبية 2023؛ يلزم الرجوع للتشريعات السارية",
-      "addedThisBatch": 7,
-      "reviewedPages": [
-        9,
-        25,
-        30,
-        35,
-        45,
-        50,
-        55
-      ],
-      "remaining": "الفهرس تجريبي ويحتاج الرجوع إلى النصوص الرسمية وتعديلاتها للتحقق من سريان الأحكام."
+      "addedThisBatch": 9,
+      "coverageMatrix": "banks/coverage-13.json",
+      "reviewNote": "النسخة التجريبية ٢٠٢٣ فهرس واسع للوثائق. تمت مراجعة الفهرس وأضيفت أمثلة، وتبقى مطابقة كل وثيقة وتعديلاتها بالنص الرسمي."
     },
     "16": {
       "edition": "عرض تدريبي 2025/2026",
@@ -374,30 +343,51 @@
       "remaining": "مسار البوابة مثال من إصدار الدليل، ويحتاج التحقق من الواجهة الحالية.",
       "addedThisBatch": 21,
       "coverageMatrix": "banks/coverage-21.json"
+    },
+    "28": {
+      "status": "complete",
+      "source": "references/28-promotions.pdf",
+      "edition": "ملخص بصري مرفق، غير مؤرخ",
+      "addedThisBatch": 8,
+      "coverageMatrix": "banks/coverage-28.json",
+      "reviewNote": "اكتملت محاور الملخص البصري ذي ٤ صفحات. الملخص غير مؤرخ، ولا يثبت وحده سريان الشروط أو النسب. يرجع إلى وزارة العمل والقرار المختص."
     }
   },
   "technicalChecks": [
-    "bank schema and unique IDs/options",
-    "legacy record counts",
-    "JavaScript syntax"
+    "JSON and bank validation",
+    "400 legacy records retained",
+    "Five selection models, 40 questions each",
+    "Chromium emulation: Pixel 7, iPhone 13, iPad 7",
+    "Service worker install, offline references 28 and 6, score persistence",
+    "Similarity review of 1895 records, 41 candidate pairs"
   ],
   "remaining": [
-    "استكمال التغطية الأكاديمية للمراجع الجزئية والتحقق من مطابقة النسخ الأصلية",
-    "اختبارات الأجهزة الفعلية والتحقق من النشر"
+    "استكمال توثيق المرجع ١٠ ومطابقة الأحكام مع التوجيهات السارية",
+    "مطابقة وثائق الفهرس وتعديلاتها في المرجع ١٣",
+    "مطابقة بقية ملاحق المرجع ٢٥ واللوائح السارية",
+    "اختبار ميداني على أجهزة Android وiPhone فعلية ومتصفح Safari",
+    "مراجعة التشابه الدلالي الذي قد لا يكشفه الفحص النصي"
   ],
   "resume": {
-    "reference": 20,
-    "source": "https://home.moe.gov.om/images/library/file/Book874678.pdf",
-    "action": "مراجعة بقية محاور الدليل مع تجنب تكرار أسئلة المرجع 23"
+    "reference": 10,
+    "action": "مطابقة مدد الإجازات مع تنظيم الخدمة والجهة المختصة، ثم المرجعين ١٣ و٢٥"
   },
-  "deployment": "لم يتحقق نشر هذه الدفعة بعد.",
-  "next": "مراجعة بقية محاور الدليل مع تجنب تكرار أسئلة المرجع 23",
-  "nextResume": "استكمال مراجعة المصادر المعتمدة للمرجع 6، والتحقق القانوني للمرجع 10، ومراجعة ما تبقى من تفاصيل 11 و13 و20 و23 و25 و28.",
+  "deployment": "تراجع نتيجة GitHub Pages بعد حفظ هذا التحديث.",
+  "next": "مطابقة مدد الإجازات مع تنظيم الخدمة والجهة المختصة، ثم المرجعين ١٣ و٢٥",
+  "nextResume": "مطابقة مدد الإجازات مع تنظيم الخدمة والجهة المختصة، ثم المرجعين ١٣ و٢٥",
   "interfaceReview": {
     "summaries": 28,
     "selectionModels": 5,
     "questionsPerModel": 40,
     "referencesPerModel": 28,
     "notes": "ملخصات انتقائية قابلة للتحميل. خريطة وشبكة ارتقاء مواد مساندة للمرجع 27، والعرض التدريبي المرفق مطابق للمرجع 16."
+  },
+  "qualityReview": {
+    "date": "2026-12-21",
+    "added": 58,
+    "academicScope": "اكتمال المراجع ٦ و١١ و٢٠ و٢٣ و٢٨ ضمن النسخ المتاحة، مع التحفظات التنظيمية المسجلة",
+    "legalReview": "assets/regulatory-review.json",
+    "similarityReview": "QUALITY_REVIEW_2026-12-21.md",
+    "mobile": "Chromium emulation: Pixel 7, iPhone 13, iPad 7. Service worker and offline scoring tested. Physical devices and Safari pending."
   }
 }
