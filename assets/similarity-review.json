@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "recordsAtReview": 1895,
+  "recordsAtReview": 1920,
   "method": "character n-gram cosine; candidates require human review",
   "threshold": 0.65,
   "limitations": "مقارنة محارف لأقرب أربعة جيران لكل سؤال. لا تكشف كل التكرار الدلالي.",
