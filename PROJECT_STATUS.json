@@ -466,7 +466,9 @@
     "quizScoringCases": "passed for all existing banks: full, zero, partial and empty submissions",
     "selectionModels": "passed: 5 models × 40 questions; all 34 references represented",
     "mobilePhysicalDevices": "not performed in this execution",
-    "pwa": "cache list updated; hosted deployment must be checked after commit"
+    "pwa": "cache list updated; hosted deployment must be checked after commit",
+    "publishedLibrary": "added cache-busting version for library index after a live stale-cache observation; recheck details route after redeploy"
   },
-  "nextStep": "التحقق من بناء GitHub Pages المنشور بعد حفظ الدفعة؛ اختبار الأجهزة الفعلية ما زال غير منفذ."
+  "nextStep": "التحقق من بناء GitHub Pages المنشور بعد حفظ الدفعة؛ اختبار الأجهزة الفعلية ما زال غير منفذ.",
+  "contentCommit": "ebd657ee2cfe75405b99d0e40f0e2e4070c33965"
 }
