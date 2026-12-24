@@ -690,6 +690,34 @@
         "page": "ص الملف ١",
         "source": "15.pdf",
         "question": "R15-3"
+      },
+      {
+        "label": "موضع حرس العلم",
+        "description": "يقف الحرس يسار العلم ويمين الطابور.",
+        "page": "ص الملف ٦",
+        "source": "references/15-flag-ceremony-traditions.pdf",
+        "question": "R15-15"
+      },
+      {
+        "label": "رفع العلم",
+        "description": "يتبع الرفع تسلسل الإيعاز ومواجهة السارية.",
+        "page": "ص الملف ٧",
+        "source": "references/15-flag-ceremony-traditions.pdf",
+        "question": "R15-16"
+      },
+      {
+        "label": "طي العلم",
+        "description": "يبدأ الطي بالطول مرتين.",
+        "page": "ص الملف ٨",
+        "source": "references/15-flag-ceremony-traditions.pdf",
+        "question": "R15-17"
+      },
+      {
+        "label": "لف العلم",
+        "description": "يلف من الوسط إلى الأطراف ويظهر الشعار للخارج.",
+        "page": "ص الملف ٩",
+        "source": "references/15-flag-ceremony-traditions.pdf",
+        "question": "R15-18"
       }
     ]
   },
@@ -1327,6 +1355,327 @@
         "page": "ص الملف ٣",
         "source": "references/28-promotions.pdf",
         "question": "R28-11"
+      }
+    ]
+  },
+  "29": {
+    "title": "الدليل الاسترشادي لإجراءات إنهاء الخدمة للعام الدراسي ٢٠٢٤–٢٠٢٥م",
+    "images": [
+      "infographics/29.png"
+    ],
+    "nodes": [
+      {
+        "label": "التحقق المسبق",
+        "description": "تراجع الرغبة في إنهاء الخدمة واستحقاق التقاعد قبل تقديم الطلب.",
+        "page": "ص الملف ٢",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-1"
+      },
+      {
+        "label": "نظام موارد",
+        "description": "تسجل خطوات الطلب عبر النظام الإلكتروني وفق الدليل.",
+        "page": "ص الملف ٣",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-2"
+      },
+      {
+        "label": "سبب الطلب",
+        "description": "يحدد سبب الإنهاء بما يوافق فئة الموظف ونوع الحالة.",
+        "page": "ص الملف ٤",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-3"
+      },
+      {
+        "label": "الموافقات",
+        "description": "تتابع الموافقات حتى اعتماد الطلب وإصدار القرار.",
+        "page": "ص الملف ٤",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-4"
+      },
+      {
+        "label": "تاريخ النفاذ",
+        "description": "يثبت تاريخ سريان الإنهاء في المعاملة.",
+        "page": "ص الملف ٣",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-5"
+      },
+      {
+        "label": "الحقوق التقاعدية",
+        "description": "تحول الاستفسارات عن الاستحقاق إلى الجهة المختصة.",
+        "page": "ص الملف ٢",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-6"
+      },
+      {
+        "label": "تنبيه الإصدار",
+        "description": "الدليل خاص بالعام ٢٠٢٤–٢٠٢٥؛ تحقق من الإجراء الحالي.",
+        "page": "ص الملف ٥",
+        "source": "references/29-end-of-service-guide-2024-2025.pdf",
+        "question": "R29-7"
+      }
+    ]
+  },
+  "30": {
+    "title": "الكفاءة في تنفيذ المهام الوظيفية",
+    "images": [
+      "infographics/30.png"
+    ],
+    "nodes": [
+      {
+        "label": "فهم المهمة",
+        "description": "تحديد المسؤوليات والمخرجات المطلوبة قبل البدء.",
+        "page": "ص الملف ٢",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-1"
+      },
+      {
+        "label": "ترتيب الأولويات",
+        "description": "تنظيم الأعمال بحسب الأهمية والوقت المتاح.",
+        "page": "ص الملف ٣",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-2"
+      },
+      {
+        "label": "إدارة الموارد",
+        "description": "توظيف الوقت والإمكانات بكفاءة.",
+        "page": "ص الملف ٣",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-3"
+      },
+      {
+        "label": "مؤشرات الإنجاز",
+        "description": "متابعة الأداء بمؤشرات واضحة.",
+        "page": "ص الملف ٣",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-4"
+      },
+      {
+        "label": "المبادرة",
+        "description": "اقتراح حلول عملية ضمن الصلاحيات.",
+        "page": "ص الملف ٤",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-5"
+      },
+      {
+        "label": "التقييم الذاتي",
+        "description": "مراجعة جودة التنفيذ وتحديد فرص التحسين.",
+        "page": "ص الملف ٤",
+        "source": "references/30-job-competence.pdf",
+        "question": "R30-6"
+      }
+    ]
+  },
+  "31": {
+    "title": "إضاءات قانونية حول المساءلة الإدارية",
+    "images": [
+      "infographics/31.png"
+    ],
+    "nodes": [
+      {
+        "label": "تحديد الواقعة",
+        "description": "وصف الفعل محل المساءلة بدقة وموضوعية.",
+        "page": "ص الملف ٢",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-1"
+      },
+      {
+        "label": "جمع الأدلة",
+        "description": "حفظ الوثائق والقرائن ذات الصلة.",
+        "page": "ص الملف ٢",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-2"
+      },
+      {
+        "label": "الإجراءات",
+        "description": "توضح النشرة خطوات عامة ولا تحل محل الأنظمة الرسمية.",
+        "page": "ص الملف ٢",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-3"
+      },
+      {
+        "label": "حق الموظف",
+        "description": "الالتزام بالإجراءات والإخطار بحسب القواعد المعمول بها.",
+        "page": "ص الملف ٣",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-4"
+      },
+      {
+        "label": "التحقق",
+        "description": "تقدير الواقعة في ضوء الأدلة والاختصاص.",
+        "page": "ص الملف ٤",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-5"
+      },
+      {
+        "label": "حدود المصدر",
+        "description": "نشرة محلية غير مؤرخة؛ راجع اللوائح والجهة المختصة.",
+        "page": "ص الملف ٤",
+        "source": "references/31-administrative-accountability.pdf",
+        "question": "R31-6"
+      }
+    ]
+  },
+  "32": {
+    "title": "جرائم المال العام والعقوبات المقررة لها",
+    "images": [
+      "infographics/32.png"
+    ],
+    "nodes": [
+      {
+        "label": "المال العام",
+        "description": "يشمل الأموال العامة وما يدخل في التعريف القانوني.",
+        "page": "ص الملف ٢",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-1"
+      },
+      {
+        "label": "المحافظة",
+        "description": "يحظر الاعتداء أو التصرف خلافًا للقانون.",
+        "page": "ص الملف ٢",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-2"
+      },
+      {
+        "label": "منع الإساءة",
+        "description": "يتخذ المسؤول ما يلزم لمنع إساءة استعمال المال العام.",
+        "page": "ص الملف ٣",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-3"
+      },
+      {
+        "label": "الإبلاغ",
+        "description": "تبلغ الجهات المختصة فور ثبوت مخالفة.",
+        "page": "ص الملف ٣",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-4"
+      },
+      {
+        "label": "منفعة المنصب",
+        "description": "يحظر استغلال المنصب لتحقيق منفعة.",
+        "page": "ص الملف ٣",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-5"
+      },
+      {
+        "label": "الاستخدام",
+        "description": "لا تستخدم الأموال العامة لأغراض شخصية.",
+        "page": "ص الملف ٤",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-6"
+      },
+      {
+        "label": "السرية",
+        "description": "تظل المعلومات الوظيفية السرية محمية وفق النص.",
+        "page": "ص الملف ٤",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-7"
+      },
+      {
+        "label": "التحقق القانوني",
+        "description": "تراجع النسخة النافذة والتعديلات قبل تطبيق العقوبة.",
+        "page": "ص الملف ٥",
+        "source": "references/32-law-112-2011.pdf",
+        "question": "R32-8"
+      }
+    ]
+  },
+  "33": {
+    "title": "الواجبات الوظيفية من المنظور الشرعي",
+    "images": [
+      "infographics/33.png"
+    ],
+    "nodes": [
+      {
+        "label": "الأمانة",
+        "description": "أداء العمل بنزاهة وحفظ المسؤولية.",
+        "page": "ص الملف ٢",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-1"
+      },
+      {
+        "label": "الرقابة الذاتية",
+        "description": "مراجعة السلوك المهني ومقاصده.",
+        "page": "ص الملف ٢",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-2"
+      },
+      {
+        "label": "حماية الموارد",
+        "description": "تجنب استغلال الممتلكات العامة للمصلحة الشخصية.",
+        "page": "ص الملف ٣",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-3"
+      },
+      {
+        "label": "الإتقان",
+        "description": "إنجاز العمل بكفاءة وجودة.",
+        "page": "ص الملف ٣",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-4"
+      },
+      {
+        "label": "المسؤولية",
+        "description": "الالتزام بواجبات الوظيفة وخدمة المستفيدين.",
+        "page": "ص الملف ٤",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-5"
+      },
+      {
+        "label": "نطاق الملخص",
+        "description": "مادة قيمية توعوية وليست تفسيرًا قانونيًا.",
+        "page": "ص الملف ٤",
+        "source": "references/33-duties-islamic-perspective.pdf",
+        "question": "R33-6"
+      }
+    ]
+  },
+  "34": {
+    "title": "دليل آلية اختيار وتكريم الطلبة المجيدين تحصيليًا",
+    "images": [
+      "infographics/34.png"
+    ],
+    "nodes": [
+      {
+        "label": "غرض الدليل",
+        "description": "تنظيم آلية مدرسية للتقدير والتحفيز.",
+        "page": "ص الملف ٢",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-1"
+      },
+      {
+        "label": "الصفوف ٥–٩",
+        "description": "يعرض الدليل معادلة تجمع متوسط المواد الأساسية والتحصيل العام.",
+        "page": "ص الملف ٢",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-2"
+      },
+      {
+        "label": "الصف العاشر",
+        "description": "تختلف الأوزان الواردة عن الصفوف الأدنى.",
+        "page": "ص الملف ٢",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-3"
+      },
+      {
+        "label": "الصفوف ١١–١٢",
+        "description": "تراعى المواد الإجبارية والتحصيل العام وفق الدليل.",
+        "page": "ص الملف ٣",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-4"
+      },
+      {
+        "label": "المفاضلة",
+        "description": "تستخدم النتائج الموثقة ضمن معايير الدليل المحلي.",
+        "page": "ص الملف ٥",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-5"
+      },
+      {
+        "label": "تنبيه النطاق",
+        "description": "دليل محلي غير مؤرخ؛ تحقق من التوجيهات الوزارية الحالية.",
+        "page": "ص الملف ٥",
+        "source": "references/34-gifted-selection-south-al-batinah.pdf",
+        "question": "R34-6"
       }
     ]
   }

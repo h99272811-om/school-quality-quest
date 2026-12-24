@@ -1,7 +1,7 @@
 """Render Arabic learning infographics from curated, question-linked source notes.
 Requires Pillow with libraqm, reportlab and the Noto Sans Arabic fonts.
 """
-import json, re, io, math
+import json, re, io, math, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from reportlab.pdfgen import canvas
@@ -154,10 +154,11 @@ for line in Path('scripts/infographic-content.txt').read_text().splitlines():
  if line.startswith('@'):
   n,mode,sub=line[1:].split('|');n=int(n);sections[n]=(mode,sub,[])
  else:sections[n][2].append(line.split('|',2))
-catalog={}
-for n in range(1,29):
+catalog=json.loads(Path('infographics/catalog.json').read_text()) if Path('infographics/catalog.json').exists() else {}
+targets=[int(x) for x in sys.argv[1:]] if len(sys.argv)>1 else list(range(1,29))
+for n in targets:
  b=json.loads(Path(f'banks/reference-{n}.json').read_text());qs={q['id']:q for q in b['questions']}
- parts=[n,29] if n==22 else [n];images=[];allnodes=[]
+ parts=[n,29] if n==22 else [n+1 if n>=29 else n];images=[];allnodes=[]
  for part,section in enumerate(parts,1):
   mode,sub,items=sections[section];nodes=[]
   for qid,label,desc in items:

@@ -1,6 +1,6 @@
 (async()=>{
  const n=new URLSearchParams(location.search).get('ref');
- if(!['6','10','11','13','20','23','25','28'].includes(n))return;
+ if(!['6','10','11','13','20','23','25','28','29','31','32','34'].includes(n))return;
  try{
   const r=await fetch('assets/regulatory-review.json');if(!r.ok)return;
   const data=await r.json(),entry=data.references[n];if(!entry)return;

@@ -1,0 +1,49 @@
+{
+  "title": "دليل آلية اختيار وتكريم الطلبة المجيدين تحصيليًا",
+  "edition": "دليل مديرية التربية والتعليم بمحافظة جنوب الباطنة؛ دون تاريخ إصدار ظاهر",
+  "note": "الآليات والأوزان الواردة خاصة بالدليل المحلي المرفق لمحافظة جنوب الباطنة، ولا تعمم كآلية وطنية أو راهنة دون تعميم معتمد.",
+  "nodes": [
+    {
+      "label": "دليل مديرية التربية والتعليم بمحافظة جنوب الباطنة؛ دون تاريخ إصدار ظاهر",
+      "description": "يذكر الدليل أفضل عشرة على مستوى الصف.",
+      "page": "ص ملف 2",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-1"
+    },
+    {
+      "label": "تكريم المدرسة",
+      "description": "يذكر الدليل أفضل ثلاثة على مستوى الشعبة.",
+      "page": "ص ملف 2",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-2"
+    },
+    {
+      "label": "تكريم الشعبة",
+      "description": "هذه الأوزان واردة في الإصدار للصفوف ٥–٩.",
+      "page": "ص ملف 2",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-3"
+    },
+    {
+      "label": "معادلة الصفوف ٥–٩",
+      "description": "يفرد الدليل الصف العاشر بوزن ٦٠٪ و٤٠٪.",
+      "page": "ص ملف 3",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-4"
+    },
+    {
+      "label": "المواد الأساسية",
+      "description": "يسمي الإصدار هذه المواد إلزامية ويوازنها مع متوسط جميع المواد.",
+      "page": "ص ملف 5",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-5"
+    },
+    {
+      "label": "الصفان ١١ و١٢",
+      "description": "الأوزان صريحة في صفحة المعادلة الخاصة بالصفين ١١ و١٢.",
+      "page": "ص ملف 5",
+      "source": "references/34-gifted-selection-south-al-batinah.pdf",
+      "question": "R34-6"
+    }
+  ]
+}

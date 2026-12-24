@@ -1,0 +1,49 @@
+{
+  "title": "إضاءات قانونية حول المساءلة الإدارية",
+  "edition": "مادة توعوية أعدها قسم الشؤون القانونية بتعليمية جنوب الباطنة؛ التاريخ غير مطبوع",
+  "note": "إضاءات قانونية توعوية محلية وغير مؤرخة. الأسئلة تصف ما ورد في الملف، ولا تعتمد عليه لتحديد إجراء تأديبي نافذ قبل مراجعة الموارد البشرية والقواعد السارية.",
+  "nodes": [
+    {
+      "label": "مادة توعوية أعدها قسم الشؤون القانونية بتعليمية جنوب الباطنة؛ التاريخ غير مطبوع",
+      "description": "يعرف الملف المساءلة بمراحل تمهيدية وتحقيق وقرار عند ثبوت المخالفة.",
+      "page": "ص ملف 2",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-1"
+    },
+    {
+      "label": "مفهوم المساءلة في الملف",
+      "description": "هذا ترتيب موجز كما يظهر في مقدمة الإصدار.",
+      "page": "ص ملف 2",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-2"
+    },
+    {
+      "label": "ترتيب الإجراءات",
+      "description": "يشير الملف إلى المعالجة الداخلية للمخالفة البسيطة في حدود الصلاحية.",
+      "page": "ص ملف 2",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-3"
+    },
+    {
+      "label": "المخالفات البسيطة",
+      "description": "يشير الملف إلى المستندات الثبوتية وتجنب الاتهام المجرد.",
+      "page": "ص ملف 3",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-4"
+    },
+    {
+      "label": "توثيق الملاحظة",
+      "description": "تعرض الصفحة خطوات تبليغ القرار وإثبات الاستلام وفق الإصدار.",
+      "page": "ص ملف 4",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-5"
+    },
+    {
+      "label": "المساءلة المهنية",
+      "description": "هذا وصف لما ورد في الكتيب، وتراجع الإجراءات الحالية مع المختصين.",
+      "page": "ص ملف 4",
+      "source": "references/31-administrative-accountability.pdf",
+      "question": "R31-6"
+    }
+  ]
+}

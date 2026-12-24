@@ -998,10 +998,15 @@
     {
       "title": "مرسوم إصدار قانون التعليم المدرسي ٣١/٢٠٢٣",
       "url": "https://www.mjla.gov.om/images/laws/file/Book633636.pdf"
+    },
+    {
+      "title": "قانون التعليم المدرسي ٣١/٢٠٢٣، نسخة رسمية كاملة",
+      "url": "references/13-school-law-2023.pdf"
     }
   ],
   "reviewNote": "أضيفت أسئلة موثقة من النص الرسمي أو الدليل التنظيمي المحدد في مصدر كل سؤال. تبقى مطابقة جميع أحكام المرجع وتعديلاتها السارية مطلوبة.",
   "supplementalSources": [
-    "https://www.mjla.gov.om/images/laws/file/Book752381.pdf"
+    "https://www.mjla.gov.om/images/laws/file/Book752381.pdf",
+    "references/13-school-law-2023.pdf"
   ]
 }
